@@ -4,6 +4,12 @@
 
 برای اطلاعات بیشتر راجب ابزار های بوستان [به این لینک بروید](https://nustools.ir/).
 
+<div align='center'>
+
+آخرین نسخه: [![](https://img.shields.io/github/package-json/v/alialmasi/nustools-ext?style=flat-square&label=Latest%20Version)](https://github.com/AliAlmasi/nustools-ext/releases/latest)
+
+</div>
+
 ## این ویکی شامل:
 
 * راهنمای نصب افزونه برروی مرورگر های برپایه کروم
